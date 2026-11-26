@@ -1,108 +1,126 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mette Holmströmin portfolio – projektit, osaaminen ja yhteystiedot.">
-  <title>Osaaminen | Mette Holmström</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/script.js" defer></script>
-</head>
-<body>
-  <div class="portfolio skills">
-    <header><nav aria-label="Päävalikko"><a href="index.html">Etusivulle</a>
-<a href="projektit.html">Projektini</a>
-<a href="osaaminen.html" aria-current="page">Osaaminen</a>
-<a href="yhteystiedot.html">Yhteystiedot</a></nav></header>
-    <main>
-      <h1>OSAAMINEN</h1>
-      <div class="skills-grid">
-        <section>
-          <img class="skills-image" src="images/suunnittelu.png" alt="UX/UI-suunnittelun kuva">
-          <h2>UX/UI suunnittelu ja työkalut</h2>
-          <details class="skills-dropdown">
-            <summary>Näytä osaamiset</summary>
-            <ul>
-              <li>Käyttöliittymien suunnittelu</li>
-              <li>Klikattavien prototyyppien tekeminen</li>
-              <li>Värien ja typografian suunnittelu</li>
-              <li>Käyttäjän etenemisen suunnittelu</li>
-              <li>Figma</li>
-              <li>Balsamiq</li>
-              <li>Moqups</li>
-            </ul>
-          </details>
-        </section>
-
-        <section>
-          <img class="skills-image" src="images/koodi.png" alt="Koodauksen kuva">
-          <h2>Tekniset taidot</h2>
-          <details class="skills-dropdown">
-            <summary>Näytä osaamiset</summary>
-            <ul>
-              <li>Sivujen rakentaminen HTML:llä ja CSS:llä</li>
-              <li>Ulkoasun ja asettelun toteutus</li>
-              <li>JavaScriptin perusteet</li>
-              <li>Git-versionhallinnan perusteet</li>
-              <li>Pythonin perusteet</li>
-              <li>Linux perusteet</li>
-              <li>HeidiSQL perusteet</li>
-              <li>Visual Studio Code</li>
-            </ul>
-          </details>
-        </section>
-
-        <section>
-          <img class="skills-image" src="images/canva.jpg" alt="Canvalla tehty kuva">
-          <h2>Digitaalisten alustojen ylläpito</h2>
-          <details class="skills-dropdown">
-            <summary>Näytä osaamiset</summary>
-            <ul>
-              <li>Verkkosivujen sisältöjen päivittäminen</li>
-              <li>Somekanavien ylläpito (Instagram, Facebook)</li>
-              <li>Julkaisujen suunnittelu ja tekeminen</li>
-              <li>Kuvien ja videoiden muokkaaminen (canva, CapCut, DaVinci Resolve)</li>
-            </ul>
-          </details>
-        </section>
-      </div>
-      <section class="certificates">
-  <h2>Sertifikaatit</h2>
-  <p class="certificate-hint">
-  Klikkaamalla sertifikaatin kuvaa saat sen näkyviin isompana.
-</p>
-
-<div class="certificate-grid">
-  <button class="certificate-button" type="button">
-    <img src="images/sertifikaatti.png" alt="Sertifikaatti 1">
-  </button>
-  <button class="certificate-button" type="button">
-    <img src="images/sertifikaatti2.png" alt="Sertifikaatti 2">
-  </button>
-  <button class="certificate-button" type="button">
-    <img src="images/sertifikaatti3.png" alt="Sertifikaatti 3">
-  </button>
-  <button class="certificate-button" type="button">
-    <img src="images/sertifikaatti4.png" alt="Sertifikaatti 4">
-  </button>
-  <button class="certificate-button" type="button">
-    <img src="images/sertifikaatti5.png" alt="Sertifikaatti 5">
-  </button>
-  <button class="certificate-button" type="button">
-    <img src="images/sertifikaatti6.png" alt="Sertifikaatti 6">
-  </button>
-</div>
-
-<dialog class="certificate-dialog" id="certificateDialog">
-  <button class="certificate-close" type="button" aria-label="Sulje">×</button>
-  <img id="largeCertificate" src="" alt="">
-</dialog>
-</section>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Osaamiseni | Mette Holmström</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Siirry sisältöön</a>
+    <header class="wrap">
+      <a class="logo" href="index.html" aria-label="Etusivu">MH.</a>
+      <nav aria-label="Päävalikko">
+        <a href="index.html">Etusivu</a><a href="projektit.html">Projektini</a
+        ><a href="osaaminen.html" aria-current="page">Osaamiseni</a
+        ><a href="yhteystiedot.html">Yhteystiedot</a
+        ><a href="palvelut.html" class="btn">Verkkosivupalvelut</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="wrap hero">
+        <div>
+          <span class="eyebrow">TIETOA MINUSTA</span>
+          <h1>Tietoa minusta ja <em>osaamisestani.</em></h1>
+          <p>
+            Yhdistän luovan ajattelun, ongelmanratkaisun ja käyttäjän
+            näkökulman.
+          </p>
+          <a class="btn" href="cv.pdf">Avaa CV →</a>
+        </div>
+        <img class="organic" src="images/mette.png" alt="TIETOA MINUSTA" />
+      </section>
+      <section class="wrap split section">
+        <div>
+          <h2>Minun tarinani</h2>
+          <p>
+            Opiskelen tietojenkäsittelyä Laureassa ja suuntaudun
+            UX/UI-suunnitteluun.
+          </p>
+          <p>
+            Aiempi työkokemukseni varhaiskasvatuksessa on vahvistanut
+            vuorovaikutus- ja yhteistyötaitojani.
+          </p>
+        </div>
+        <div class="panel">
+          <h3>Koulutus</h3>
+          <p>Laurea-ammattikorkeakoulu · Tietojenkäsittely</p>
+          <h3>Työkokemus</h3>
+          <p>Varhaiskasvatus</p>
+        </div>
+      </section>
+      <section class="band">
+        <div class="wrap">
+          <h2>Osaamiseni ydin – UX/UI</h2>
+          <p>Käyttäjälähtöisyys, visuaalisuus ja toimivat kokonaisuudet.</p>
+        </div>
+      </section>
+      <section class="wrap section trio">
+        <article class="panel">
+          <h2>Tekninen osaaminen</h2>
+          <ul>
+            <li>HTML ja CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>WordPress</li>
+            <li>Git ja GitHub</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h2>Suunnittelu</h2>
+          <ul>
+            <li>UX/UI</li>
+            <li>Käyttäjäpersoonat ja asiakaspolut</li>
+            <li>Prototypointi</li>
+            <li>Heuristinen arviointi</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h2>Työkalut</h2>
+          <ul>
+            <li>Figma</li>
+            <li>VS Code</li>
+            <li>Canva</li>
+            <li>Jira</li>
+          </ul>
+        </article>
+      </section>
+      <section class="wrap section">
+        <h2>Todistukset</h2>
+        <p>Avaa todistus klikkaamalla kuvaa.</p>
+        <div class="certificate-grid">
+          <button class="certificate-button">
+            <img src="images/sertifikaatti.png" alt="Todistus 1" /></button
+          ><button class="certificate-button">
+            <img src="images/sertifikaatti2.png" alt="Todistus 2" /></button
+          ><button class="certificate-button">
+            <img src="images/sertifikaatti3.png" alt="Todistus 3" /></button
+          ><button class="certificate-button">
+            <img src="images/sertifikaatti4.png" alt="Todistus 4" /></button
+          ><button class="certificate-button">
+            <img src="images/sertifikaatti5.png" alt="Todistus 5" /></button
+          ><button class="certificate-button">
+            <img src="images/sertifikaatti6.png" alt="Todistus 6" />
+          </button>
+        </div>
+        <dialog id="certificateDialog">
+          <button class="certificate-close" aria-label="Sulje">×</button
+          ><img id="largeCertificate" alt="" />
+        </dialog>
+      </section>
     </main>
-    <footer class="site-footer">
-  <p>© 2026 Mette Holmström · Sivusto suunniteltu ja toteutettu itse</p>
-</footer>
-  </div>
-</body>
+    <footer>
+      <div class="wrap footer">
+        <a class="logo" href="index.html">MH.</a
+        ><span>© 2026 Mette Holmström · Suunniteltu ja toteutettu itse</span
+        ><a href="https://github.com/me77e">GitHub ↗</a
+        ><a href="https://www.linkedin.com/in/mette-holmström-3308ab381"
+          >LinkedIn ↗</a
+        >
+      </div>
+    </footer>
+  </body>
 </html>
+
 

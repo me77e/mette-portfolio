@@ -1,180 +1,210 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mette Holmströmin portfolio – projektit, osaaminen ja yhteystiedot.">
-  <title>Projektini | Mette Holmström</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/script.js" defer></script>
-</head>
-<body>
-  <div class="portfolio projects">
-    <header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projektini | Mette Holmström</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Siirry sisältöön</a>
+    <header class="wrap">
+      <a class="logo" href="index.html" aria-label="Etusivu">MH.</a>
       <nav aria-label="Päävalikko">
-        <a href="index.html">Etusivulle</a>
-        <a href="projektit.html" aria-current="page">Projektini</a>
-        <a href="osaaminen.html">Osaaminen</a>
-        <a href="yhteystiedot.html">Yhteystiedot</a>
+        <a href="index.html">Etusivu</a
+        ><a href="projektit.html" aria-current="page">Projektini</a
+        ><a href="osaaminen.html">Osaamiseni</a
+        ><a href="yhteystiedot.html">Yhteystiedot</a
+        ><a href="palvelut.html" class="btn">Verkkosivupalvelut</a>
       </nav>
     </header>
-    <main>
-      <h1>PROJEKTINI</h1>
-      <div class="projects-grid">
-        <article class="project">
-          <div class="project-copy">
-            <h2>Websivun kehittäminen kurssi</h2>
-            <p>Kurssilla pääsin rakentamaan vapaavalintaisesta aiheesta yksinkertaisen nettisivun HTML JA CSS- menetelmiä käyttäen.</p>
-            <p>Opin rakentamaan monisivuisen verkkosivuston HTML:llä ja CSS:llä sekä suunnittelemaan sen rakennetta ja ulkoasua</p>
-          </div>
-          <img src="images/referenssi1.png" alt="Interior by Mette -verkkosivuston etusivu" width="377" height="239">
-          <a class="project-link" data-link="websivusto" aria-disabled="true" role="link" title="Linkin osoite lisätään js/script.js-tiedostoon" target="_blank" rel="noopener noreferrer">Tutustu verkkosivustoon</a>
-        </article>
-
-        <article class="project">
-          <div class="project-copy">
-            <h2>Digipalvelun mallinnus ja protoilu</h2>
-            <p>Ravintolajärjestelmän suunnittelu koulutehtävänä käyttäen Figmaa.</p>
-            <ul class="design-list">
-              <li>Väripaletin suunnittelu (pääväri, tehosteväri ja neutraalit värit)</li>
-              <li>Typografiointi</li>
-              <li>Uudelleen käytettävien komponenttien teko</li>
-              <li>Yhtenäinen visuaalinen ilme.</li>
-            </ul>
-            <p>Opin suunnittelemaan käyttäjän etenemistä palvelussa ja rakentamaan yhtenäisen, klikattavan prototyypin Figmassa</p>
-          </div>
-          <img src="images/referenssi2.png" alt="Ravintolajärjestelmän Figma-prototyypin kuusi näkymää" width="404" height="181">
-          <a class="project-link" href="https://www.figma.com/design/Uyqt47PkV9EQf3n2AGcBfE/Ravintola-varaus--Web?node-id=1-2&amp;t=1EPfFLpC65Qg4VO7-1" target="_blank" rel="noopener noreferrer">Tutustu mobiili-protoon Figmassa</a>
-        </article>
-
-        <article class="project project-extra">
-          <div class="project-copy">
-            <h2>Digipalvelujen mallinnus ja protoilu</h2>
-            <p>Figmalla suunniteltu ja toteutettu ravintolan varausjärjestelmän proto. Mietitty visuaalisuus ja värit niin, että ne säilyvät jokaisessa näkymässä samana.</p>
-          </div>
-          <img src="images/figma.web.png" alt="Figmalla suunniteltu ravintolan varausjärjestelmän prototyyppi">
-          <a class="project-link" href="https://www.figma.com/design/Uyqt47PkV9EQf3n2AGcBfE/Ravintola-varaus--Web?node-id=1-2&amp;t=1EPfFLpC65Qg4VO7-1" target="_blank" rel="noopener noreferrer">Tutustu web-protoon Figmassa</a>
-        </article>
-
-        <article class="project project-extra">
-          <div class="project-copy">
-            <h2>Ensimmäinen html nettisivuni</h2>
-            <p>Tässä harjoittelin tekemään yksinkertaisen nettisivun käyttäen HTML- ja CSS-menetelmiä.</p>
-          </div>
-          <img src="images/ekahtml1.png" alt="Ensimmäinen HTML-verkkosivuni">
-          <a class="project-link" href="https://me77e.github.io/Websivuston_kehittaminen_syksy_2025/" target="_blank" rel="noopener noreferrer">Tutustu ensimmäiseen HTML-nettisivuuni</a>
-        </article>
-
-        <article class="project project-extra">
-          <div class="project-copy">
-            <h2>Mediatiedote</h2>
-            <p>Koulutyönä suunniteltu ja toteutettu mediatiedote ja virkistyspäivän tiedote.</p>
-            <p>Koulutyönä suunnittelin ja toteutin mediatiedotteen sekä virkistyspäivän tiedotteen.</p>
-            <p>Harjoittelin tärkeimpien tietojen nostamista esiin ja tekstin sekä ulkoasun suunnittelua niin, että tiedotteet ovat selkeitä ja helposti luettavia.</p>
-          </div>
-          <img src="images/Mediatiedote.png" alt="Koulutyönä tehty mediatiedote">
-          <a class="project-link" href="mediatiedote.pdf" target="_blank" rel="noopener noreferrer">Mediatiedote-tehtäväni PDF:nä</a>
-        </article>
-
-        <article class="project project-extra">
-          <div class="project-copy">
-            <h2>Video ja editoinnin perusteet -kurssi</h2>
-            <p>Tässä harjoiteltiin videon suunnittelua ja editointia DaVinci Resolven avulla.</p>
-            <p>Suunnittelin ja editoin teen valmistamisesta lyhyen ohjevideon. Harjoittelin kuvaamaan työvaiheet selkeästi ja kokoamaan niistä sujuvan videon DaVinci Resolven avulla.</p>
-          </div>
-          <img src="images/teenkeitto.png" alt="Videon suunnittelua ja editointia">
-          <a class="project-link" href="Holmström_Mette_Storyboard.pdf" target="_blank" rel="noopener noreferrer">Teen keittäminen-tehtäväni PDF:nä</a>
-        </article>
-
-        <article class="project project-extra">
-          <div class="project-copy">
-            <h2>Video ja editoinnin perusteet -kurssi</h2>
-            <p>Tässä harjoittelimme sarjakuvan suunnittelua ja tekemistä.</p>
-            <p>Suunnittelin ja toteutin sarjakuvan ideasta valmiiksi kokonaisuudeksi. Harjoittelin tarinan etenemisen suunnittelua, tapahtumien jakamista ruutuihin sekä kuvien ja puhekuplien käyttöä tarinan kertomisessa.</p>
-          </div>
-          <img src="images/storyboard.png" alt="Videon storyboard">
-          <a class="project-link" href="Holmström_Mette_Sina_Paivana.pdf" target="_blank" rel="noopener noreferrer">Storyboard-tehtäväni PDF:nä</a>
-        </article>
-
-<article class="project project-extra">
-    <div class="project-copy">
-        <h2>Sankofa ry – Verkkosivuston suunnittelu ja toteutus</h2>
-
-        <p>Suunnittelin ja toteutin Sankofa ry:lle kaksikielisen verkkosivuston yhdistyksen tarpeiden ja toiveiden pohjalta.</p>
-
-        <p>Projektissa vastasin verkkosivuston visuaalisesta suunnittelusta, rakenteesta ja teknisestä toteutuksesta käyttäen HTML:ää, CSS:ää ja JavaScriptiä.</p>
-
-        <p>Opin asiakaslähtöistä verkkosivusuunnittelua, responsiivisen sivuston toteuttamista sekä verkkosivuston julkaisemista omalla verkkotunnuksella. 
-          Lisäksi opin ottamaan käyttöön CMS-sisällönhallintajärjestelmän, jonka avulla yhdistyksen edustaja voi itsenäisesti lisätä, muokata ja päivittää verkkosivuston sisältöä ilman ohjelmointiosaamista.</p>
-    </div>
-
-    <img src="images/sankofa.png" alt="Sankofa ry:n verkkosivuston etusivu">
-
-    <a class="project-link"
-       href="https://www.sankofa.fi/"
-       target="_blank"
-       rel="noopener noreferrer">
-       Tutustu Sankofa ry:n verkkosivustoon
-    </a>
-</article>
-     
-<article class="project project-extra">
-    <div class="project-copy">
-        <h2>Sankofa ry – UX/UI-suunnittelu Figmassa</h2>
-
-        <p>Suunnittelin Sankofa ry:n verkkosivuston visuaalisen ilmeen ja käyttöliittymän Figmassa ennen varsinaista verkkosivuston toteutusta.</p>
-
-        <p>Projektissa keskityin värimaailman, typografian, sivurakenteen ja käyttäjäystävällisen kokonaisuuden suunnitteluun yhdistyksen tarpeiden pohjalta.</p>
-
-        <p>Opin hyödyntämään Figmaa asiakasprojektin suunnittelussa sekä muuttamaan visuaaliset suunnitelmat toimivan verkkosivuston pohjaksi.</p>
-
-        <p>Figma-suunnitelma toimi verkkosivuston toteutuksen lähtökohtana, mutta projektin edetessä sivuston ulkoasua ja rakennetta kehitettiin edelleen asiakkaan toiveiden ja tarpeiden mukaisesti. 
-          Lopullinen verkkosivusto poikkeaa siksi osittain alkuperäisestä suunnitelmasta. </p>
-         <h4>Saamani palaute koko projektista:</h4>
-        <p>"Meten kanssa työskentely on ollut iso ilo. Mette onnistui loihtimaan juuri yhdistyksemme näköiset, toimivat ja käyttäjäystävälliset sivut. 
-          Mette osasi todella taitavasti haastaa omia ennakkoluulojani nettisivuista ja luoda yhdistyksemme melko vähäisellä matriaalilla ihanan kertovat ja visuaaliset sivut. 
-          Mette teki oloni mukavaksi kertoa rehellisen mielipiteeni ja kunnioitti toiveitani samalla huolehtien käyttäjäystävällisyydestä. 
-          Tunne hänen kanssaan työskentelyssä oli luottavainen ja innostunut, innostuin itsekin prosessin aikana ideoimaan ja sain yhdistyksen toimintaan nyt lisää tuulta kiitos Meten! 
-          Kaiken lisäksi Mette oli helppo tavoittaa. Kiitos super paljon aivan upeista sivuista Mette, tekisin ehdottomasti toisetki sivut Meten kanssa!" </p>  
-    </div>
-
-    <img src="images/sankofa-figma.png"
-         alt="Sankofa ry:n verkkosivuston Figma-suunnitelma">
-
-    <a class="project-link"
-       href="https://www.figma.com/design/NZolTmctZ0navwYpBjfiJC/Sankofa-ry?node-id=0-1&amp;t=SXPNHeOlG1TFfbqH-1"
-       target="_blank"
-       rel="noopener noreferrer">
-       Tutustu Sankofa ry:n Figma-suunnitelmaan
-    </a>
-</article>
-
-<article class="project project-extra">
-    <div class="project-copy">
-        <h2>Hiustenhoitosarjan lanseerauskampanja</h2>
-
-        <p>Koulutehtävänä suunnittelin kuvitteellisen hiustenhoitosarjan lanseerauskampanjan ja siihen liittyvän tapahtuman Figmassa.</p>
-
-        <p>Projektissa keskityin kampanjan visuaalisen ilmeen, värimaailman, typografian ja markkinointiviestinnän suunnitteluun. Tavoitteena oli luoda yhtenäinen ja houkutteleva kokonaisuus, joka herättää kohderyhmän kiinnostuksen.</p>
-
-        <p>Opin suunnittelemaan kampanjan visuaalista kokonaisuutta, huomioimaan kohderyhmän tarpeita sekä yhdistämään luovan ideoinnin ja markkinoinnin tavoitteet.</p>
-    </div>
-
-    <img src="images/kampanja.png"
-         alt="Hiustenhoitosarjan lanseerauskampanjan Figma-suunnitelma">
-
-    <a class="project-link"
-       href="https://www.figma.com/design/FnMUXZCDezpEmvRx4Ump8k/Kampanja?node-id=107-711&amp;t=3UUkltjd34G5LOYS-1"
-       target="_blank"
-       rel="noopener noreferrer">
-       Tutustu kampanjasuunnitelmaan Figmassa
-    </a>
-</article>
-      </div>
+    <main id="main">
+      <section class="wrap section">
+        <span class="eyebrow">PORTFOLIO</span>
+        <h1>Töitäni ja <em>oppimiskokemuksiani.</em></h1>
+        <p>Koulu- ja asiakasprojektini sekä suunnitteluharjoitukseni.</p>
+        <div class="filters" aria-label="Suodata projektit">
+          <button data-filter="Kaikki" aria-pressed="true">Kaikki</button
+          ><button data-filter="UX/UI" aria-pressed="false">UX/UI</button
+          ><button data-filter="Verkkokehitys" aria-pressed="false">
+            Verkkokehitys</button
+          ><button data-filter="Visuaalinen suunnittelu" aria-pressed="false">
+            Visuaalinen suunnittelu</button
+          ><button data-filter="Muut työt" aria-pressed="false">
+            Muut työt
+          </button>
+        </div>
+        <div class="cards">
+          <article class="card project" data-category="Verkkokehitys">
+            <img
+              src="images/sankofa.png"
+              alt="Sankofa ry – verkkosivuprojekti – projektikuva"
+              loading="lazy"
+            />
+            <div class="cardbody">
+              <span class="eyebrow">Verkkokehitys</span>
+              <h2>Sankofa ry – verkkosivuprojekti</h2>
+              <p>
+                Kaksikielinen verkkosivusto yhdistykselle. HTML, CSS, JavaScript
+                ja sisällönhallinta.
+              </p>
+              <a
+                class="more"
+                href="https://www.sankofa.fi/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tutustu projektiin ↗</a
+              >
+            </div>
+          </article>
+          <article class="card project" data-category="Visuaalinen suunnittelu">
+            <img
+              src="images/kampanja.png"
+              alt="Kampanjan suunnittelu – projektikuva"
+              loading="lazy"
+            />
+            <div class="cardbody">
+              <span class="eyebrow">Visuaalinen suunnittelu</span>
+              <h2>Kampanjan suunnittelu</h2>
+              <p>
+                Hiustenhoitotuotteen lanseerauskampanja ja Figma-prototyyppi.
+              </p>
+              <a
+                class="more"
+                href="https://www.figma.com/design/FnMUXZCDezpEmvRx4Ump8k/Kampanja?node-id=107-711"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tutustu projektiin ↗</a
+              >
+            </div>
+          </article>
+          <article class="card project" data-category="UX/UI">
+            <img
+              src="images/figma.web.png"
+              alt="Ravintolan digipalvelu – projektikuva"
+              loading="lazy"
+            />
+            <div class="cardbody">
+              <span class="eyebrow">UX/UI</span>
+              <h2>Ravintolan digipalvelu</h2>
+              <p>Digipalvelun mallinnus ja prototypointi Figmalla.</p>
+              <a
+                class="more"
+                href="https://www.figma.com/proto/Uyqt47PkV9EQf3n2AGcBfE/Ravintola-varaus--Web?node-id=1-2"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tutustu projektiin ↗</a
+              >
+            </div>
+          </article>
+          <article class="card project" data-category="Verkkokehitys">
+            <img
+              src="images/referenssi1.png"
+              alt="Websivun kehittäminen – projektikuva"
+              loading="lazy"
+            />
+            <div class="cardbody">
+              <span class="eyebrow">Verkkokehitys</span>
+              <h2>Websivun kehittäminen</h2>
+              <p>Monisivuinen verkkosivusto HTML- ja CSS-tekniikoilla.</p>
+              <a
+                class="more"
+                href="https://me77e.github.io/Websivuston_kehittaminen_syksy_2025/Ws07_projekti/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tutustu projektiin ↗</a
+              >
+            </div>
+          </article>
+          <article class="card project" data-category="Verkkokehitys">
+            <img
+              src="images/ekahtml1.png"
+              alt="Ensimmäinen HTML-sivusto – projektikuva"
+              loading="lazy"
+            />
+            <div class="cardbody">
+              <span class="eyebrow">Verkkokehitys</span>
+              <h2>Ensimmäinen HTML-sivusto</h2>
+              <p>Verkkokehityksen perusteiden harjoittelua.</p>
+              <a
+                class="more"
+                href="https://me77e.github.io/Websivuston_kehittaminen_syksy_2025/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tutustu projektiin ↗</a
+              >
+            </div>
+          </article>
+          <article class="card project" data-category="Muut työt">
+            <img
+              src="images/Mediatiedote.png"
+              alt="Mediatiedote – projektikuva"
+              loading="lazy"
+            />
+            <div class="cardbody">
+              <span class="eyebrow">Muut työt</span>
+              <h2>Mediatiedote</h2>
+              <p>Viestinnän harjoitustyö.</p>
+              <a
+                class="more"
+                href="mediatiedote.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tutustu projektiin ↗</a
+              >
+            </div>
+          </article>
+          <article class="card project" data-category="Muut työt">
+            <img
+              src="images/storyboard.png"
+              alt="Storyboard – projektikuva"
+              loading="lazy"
+            />
+            <div class="cardbody">
+              <span class="eyebrow">Muut työt</span>
+              <h2>Storyboard</h2>
+              <p>Visuaalisen tarinankerronnan harjoitus.</p>
+              <a
+                class="more"
+                href="Holmström_Mette_Storyboard.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tutustu projektiin ↗</a
+              >
+            </div>
+          </article>
+          <article class="card project" data-category="Muut työt">
+            <img
+              src="images/teenkeitto.png"
+              alt="Teenkeitto – projektikuva"
+              loading="lazy"
+            />
+            <div class="cardbody">
+              <span class="eyebrow">Muut työt</span>
+              <h2>Teenkeitto</h2>
+              <p>Visuaalinen ohjeistus.</p>
+              <a
+                class="more"
+                href="Holmström_Mette_Sina_Paivana.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tutustu projektiin ↗</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
-    <footer class="site-footer">
-      <p>© 2026 Mette Holmström · Sivusto suunniteltu ja toteutettu itse</p>
+    <footer>
+      <div class="wrap footer">
+        <a class="logo" href="index.html">MH.</a
+        ><span>© 2026 Mette Holmström · Suunniteltu ja toteutettu itse</span
+        ><a href="https://github.com/me77e">GitHub ↗</a
+        ><a href="https://www.linkedin.com/in/mette-holmström-3308ab381"
+          >LinkedIn ↗</a
+        >
+      </div>
     </footer>
-  </div>
-</body>
+  </body>
 </html>

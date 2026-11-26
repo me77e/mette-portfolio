@@ -1,262 +1,581 @@
-/* Kaikkien sivujen yhteiset tyylit. */
-@font-face { font-family: 'Geologica'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/geologica-400.ttf') format('truetype'); }
-@font-face { font-family: 'Geologica'; font-style: normal; font-weight: 500; font-display: swap; src: url('../fonts/geologica-500.ttf') format('truetype'); }
-@font-face { font-family: 'Geologica'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/geologica-700.ttf') format('truetype'); }
-@font-face { font-family: 'Geologica'; font-style: normal; font-weight: 800; font-display: swap; src: url('../fonts/geologica-800.ttf') format('truetype'); }
-
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap");
+@font-face {
+  font-family: Geologica;
+  src: url("../fonts/geologica-400.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Geologica;
+  src: url("../fonts/geologica-500.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
 :root {
-  --background: #9b9182;
-  --heading: #FAF7F2;
-  --subheading: #243F35;
-  --text: #252525;
+  --cream: #f5f0e8;
+  --sand: #e5dcd0;
+  --green: #243f35;
+  --ink: #252525;
+  --sage: #a3aa96;
 }
-* { box-sizing: border-box; }
-html { font-family: 'Geologica', sans-serif; color: var(--text); background: var(--background); }
-body { margin: 0; }
-a { color: inherit; text-decoration: none; }
-a[href]:hover { text-decoration: underline; text-underline-offset: 6px; }
-a[href]:focus-visible { outline: 2px solid var(--heading); outline-offset: 6px; border-radius: 2px; }
-a[aria-disabled='true'] { cursor: default; }
-.portfolio {
-  width: 100%;
-  min-height: 100vh;
-  min-height: 100svh;
-  padding: clamp(24px, 3vw, 48px) clamp(24px, 5vw, 96px);
-  background: var(--background);
-  display: flex;
-  flex-direction: column;
+* {
+  box-sizing: border-box;
 }
-header, main { width: 100%; max-width: 1440px; margin-inline: auto; }
-main { flex: 1; display: flex; flex-direction: column; justify-content: center; }
-.home main { padding-block: 32px; }
-header { min-height: 40px; }
-nav { display: flex; justify-content: flex-end; align-items: center; gap: clamp(28px, 4vw, 76px); color: var(--subheading); font-size: clamp(21px, 1.65vw, 28px); font-weight: 500; line-height: 1.4; }
-h1 { margin: 18px 0 35px; color: var(--heading); font-size: clamp(62px, 5vw, 88px); line-height: 1.2; font-weight: 400; text-shadow: 0 4px 3px #0000003b; }
-h2 { margin: 0 0 20px; color: var(--subheading); font-size: clamp(21px, 1.65vw, 28px); line-height: 1.3; font-weight: 500; }
-p { margin: 0 0 22px; }
-/* Etusivu */
-.home { padding-top: 30px; }
-.intro-layout { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(45px, 8vw, 150px); align-items: center; }
-.intro-copy h1 { margin: 18px 0 40px; padding: 0 0 29px; border-bottom: 3px solid var(--heading); text-align: center; font-size: clamp(64px, 5.5vw, 100px); font-weight: 800; line-height: 1.2; }
-.intro-text { padding: 0 13px; font-size: clamp(17px, 1.35vw, 24px); line-height: 1.4; }
-.intro-text p:last-child { margin-bottom: 0; }
-.portrait { display: block; width: min(100%, 480px); height: auto; aspect-ratio: 263 / 352; justify-self: center; object-fit: cover; border-radius: 9px; box-shadow: 4px 5px 7px #00000040; transform: translateY(9px); }
-/* Projektini */
-.projects h1 { margin-left: -4px; margin-bottom: 36px; }
-.projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 7vw, 130px); }
-.project { min-width: 0; }
-.project-copy { padding: 0 27px; font-size: clamp(13px, 1vw, 18px); line-height: 1.4; }
-.project h2 { white-space: normal; margin-bottom: 20px; }
-.project p { margin-bottom: 13px; }
-.project img { display: block; width: 100%; height: auto; margin-top: 39px; }
-.project:nth-child(2) .project-copy { padding: 0 15px; }
-.project:nth-child(2) img { margin-top: 18px; }
-.project-link { display: block; margin-top: 23px; text-align: center; font-size: clamp(15px, 1.1vw, 20px); line-height: 1.5; }
-.design-list { list-style: none; margin: 0 0 13px; padding: 0; }
-.design-list li::before { content: '-'; }
-/* Osaaminen */
-.skills h1 { text-align: center; margin-top: 36px; margin-bottom: 62px; }
-.skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(40px, 6vw, 110px); padding: 0 8px; }
-.skills-grid h2 { min-height: 55px; margin-bottom: 9px; }
-.skills-grid ul { list-style: none; padding: 0; margin: 0; font-size: clamp(15px, 1.1vw, 20px); line-height: 1.4; }
-.skills-grid li { margin-bottom: 16px; }
-.skills-grid section:nth-child(2) li:first-child { margin-bottom: 24px; }
-.skills-grid section:nth-child(3) li { margin-bottom: 23px; }
-/* Yhteystiedot */
-.contact h1 { margin-top: 62px; margin-bottom: 61px; text-align: center; }
-.contact-details { display: flex; flex-direction: column; align-items: center; gap: 27px; text-align: center; font-size: clamp(21px, 1.65vw, 28px); font-weight: 500; line-height: 1.6; }
-.contact-details p { margin: 0; }
-.contact-details a { color: var(--subheading); }
-.envelope { display: block; width: 132px; height: 116px; margin: 40px auto 0; color: var(--heading); }
-/* Pienemmillä näytöillä sisältö asettuu väljemmin ja lopulta allekkain. */
-@media (max-width: 960px) {
-  .portfolio { padding-left: 32px; padding-right: 32px; }
-  nav { gap: 28px; font-size: 18px; }
-  .intro-layout { grid-template-columns: minmax(0, 1fr) 30%; gap: 45px; }
-  .portrait { width: 100%; height: auto; }
-  .intro-copy h1 { font-size: clamp(40px, 6.4vw, 64px); }
-  .projects-grid { gap: 40px; }
-  .project-copy, .project:nth-child(2) .project-copy { padding: 0; font-size: 12px; }
-  .project h2 { white-space: normal; }
-  .skills-grid { gap: 40px; padding: 0; }
+html {
+  scroll-behavior: smooth;
 }
-@media (max-width: 650px) {
-  .portfolio { min-height: 100svh; padding: 23px 24px 36px; }
-  nav { justify-content: center; flex-wrap: wrap; gap: 12px 20px; font-size: 15px; }
-  h1 { font-size: clamp(32px, 8vw, 48px); overflow-wrap: anywhere; }
-  h2 { font-size: 20px; }
-  .intro-layout { display: flex; flex-direction: column; gap: 32px; }
-  .intro-copy h1 { margin-top: 32px; margin-bottom: 28px; padding-bottom: 24px; font-size: clamp(38px, 10vw, 60px); }
-  .intro-text { padding: 0; font-size: 16px; line-height: 1.5; }
-  .portrait { width: min(100%, 263px); height: auto; transform: none; }
-  .projects h1 { margin: 32px 0; }
-  .projects-grid, .skills-grid { grid-template-columns: 1fr; gap: 38px; }
-  .project-copy, .project:nth-child(2) .project-copy { font-size: 14px; line-height: 1.5; }
-  .project h2 { margin-bottom: 16px; }
-  .project img, .project:nth-child(2) img { margin-top: 23px; }
-  .project-link { font-size: 15px; margin-top: 17px; }
-  .skills h1 { margin-top: 36px; margin-bottom: 38px; }
-  .skills-grid h2 { min-height: auto; margin-bottom: 20px; }
-  .skills-grid ul { font-size: 15px; line-height: 1.5; }
-  .skills-grid li { margin-bottom: 13px; }
-  .contact h1 { margin-top: 46px; margin-bottom: 40px; }
-  .contact-details { font-size: clamp(14px, 3.8vw, 20px); gap: 22px; }
-  .contact-details a { overflow-wrap: anywhere; }
-  .envelope { margin-top: 36px; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font:
+    400 16px/1.65 Geologica,
+    Arial,
+    sans-serif;
 }
-
-.skills-image {
-  display: block;
-  width: 100%;
-  max-width: 280px;
-  height: 180px;
-  object-fit: contain;
-  margin: 0 auto 1rem;
+main {
+  min-height: 75vh;
 }
-
-.skills-dropdown {
-  margin-top: 1rem;
+a {
+  color: inherit;
+  text-decoration: none;
 }
-
-.skills-dropdown summary {
-  cursor: pointer;
-  padding: 0.75rem 1rem;
-  color: #243F35;
-  border: 1px solid #243F35;
-  font: inherit;
-  font-weight: 600;
-  list-style: none;
-  border-radius: 8px;
+a:hover {
+  text-decoration: underline;
 }
-
-.skills-dropdown summary::-webkit-details-marker {
-  display: none;
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #75896b;
+  outline-offset: 4px;
 }
-
-.skills-dropdown summary::after {
-  content: "+";
-  float: right;
-}
-
-.skills-dropdown[open] summary::after {
-  content: "−";
-}
-
-.skills-dropdown ul {
-  margin-top: 1rem;
-  background-color: #FAF7F2;
-  border: 1px solid #ddd8cf;
-  border-radius: 14px;
-  padding: 1rem 1rem 1rem 2.5rem;
-}
-
-.skills main {
-  margin-top: 4rem;
-}
-
-.skills-grid section:nth-child(2) h2 {
-  margin-top: 1rem;
-  text-align: center;
-}
-
-.projects-grid .project-extra {
-  display: flex;
-  flex-direction: column;
-}
-
-.projects-grid .project-extra > img {
-  display: block;
-  width: 100%;
-  max-width: 400px;
-  height: 240px;
-  object-fit: contain;
-  margin: 1rem auto 0;
-}
-
-.projects-grid > .project {
-  background-color: #fff;
-  border: 1px solid #ddd8cf;
-  border-radius: 16px;
-  padding: 24px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-}
-
-.site-footer {
-  margin-top: 3rem;
-  padding: 1rem;
-  border-top: 1px solid #ddd8cf;
-  text-align: center;
-  color: #252525;
-  font-size: 0.9rem;
-}
-
-.certificates {
-  margin-top: 4rem;
-}
-
-.certificates h2 {
-  color: #243f35;
-}
-
-.certificate-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 1.5rem;
-  margin-top: 1.5rem;
-}
-
-.certificate-grid img {
-  width: 100%;
-  height: 220px;
-  object-fit: contain;
-}
-
-.certificate-button {
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-}
-
-.certificate-button img {
-  width: 100%;
-  height: 220px;
-  object-fit: contain;
-}
-
-.certificate-dialog {
-  position: relative;
-  width: min(90vw, 900px);
-  max-width: none;
-  max-height: 90vh;
-  padding: 2.5rem 1rem 1rem;
-  border: 0;
-  border-radius: 12px;
-}
-
-.certificate-dialog::backdrop {
-  background: rgb(0 0 0 / 75%);
-}
-
-.certificate-dialog img {
+img {
   display: block;
   max-width: 100%;
-  max-height: 80vh;
-  margin: auto;
-  object-fit: contain;
 }
-
-.certificate-close {
-  position: absolute;
-  top: 0.4rem;
-  right: 0.8rem;
-  border: 0;
-  background: none;
-  font-size: 2rem;
+h1,
+h2,
+h3,
+.logo,
+.price {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--green);
+  font-weight: 500;
+  line-height: 1.12;
+  margin: 0 0 20px;
+}
+h1 {
+  font-size: clamp(38px, 5vw, 76px);
+  letter-spacing: -0.045em;
+}
+h2 {
+  font-size: clamp(26px, 3vw, 44px);
+  letter-spacing: -0.025em;
+}
+h3 {
+  font-size: 24px;
+}
+p {
+  margin: 0 0 20px;
+}
+button {
+  font: inherit;
   cursor: pointer;
 }
-
-.certificate-hint {
-  font-style: italic;
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding-block: 20px;
+  border-bottom: 1px solid var(--sand);
+}
+.wrap {
+  width: min(90%, 1240px);
+  margin-inline: auto;
+}
+.logo {
+  font-size: 36px;
+  margin: 0;
+  white-space: nowrap;
+}
+nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2vw, 30px);
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+nav a[aria-current="page"]:not(.btn) {
+  border-bottom: 2px solid var(--green);
+}
+.btn,
+.outline {
+  display: inline-block;
+  border-radius: 40px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 4px 5px 4px 0;
+  border: 1px solid var(--green);
+}
+.btn {
+  background: var(--green);
+  color: white;
+}
+.outline {
+  color: var(--green);
+}
+.btn:hover,
+.outline:hover {
+  filter: brightness(1.12);
+  text-decoration: none;
+}
+.hero,
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 5vw, 76px);
+  align-items: center;
+}
+.hero {
+  padding-block: 65px;
+}
+.hero p {
+  max-width: 600px;
+}
+.organic {
+  width: 100%;
+  height: clamp(300px, 39vw, 510px);
+  object-fit: cover;
+  border-radius: 48% 0 0 35% / 45% 0 0 32%;
+  background: var(--sand);
+}
+.eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  color: inherit;
+}
+.section {
+  padding-block: 52px;
+}
+.trio,
+.cards,
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.highlights {
+  padding: 24px 0;
+  border-block: 1px solid var(--sand);
+  color: var(--green);
+  text-align: center;
+}
+.rounded {
+  border-radius: 24px;
+  width: 100%;
+}
+.cards {
+  margin: 24px 0;
+}
+.card,
+.panel {
+  background: #eee6db;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.card img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: contain;
+  background: #e5dcd0;
+  padding: 12px;
+}
+.cardbody,
+.panel {
+  padding: 26px;
+}
+.card h2,
+.panel h2 {
+  font-size: 28px;
+}
+.card p,
+.panel p {
+  font-size: 15px;
+}
+.more {
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.band,
+footer {
+  background: var(--green);
+  color: var(--cream);
+  padding-block: 44px;
+}
+.band h2,
+.band h3,
+footer .logo,
+.featured h2 {
+  color: var(--cream);
+}
+.band .btn,
+.featured .btn {
+  background: var(--cream);
+  color: var(--green);
+}
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+.footer span {
+  flex: 1;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 28px 0;
+}
+.filters button {
+  border: 1px solid var(--green);
+  background: transparent;
+  border-radius: 40px;
+  padding: 9px 16px;
+  color: var(--green);
+}
+.filters button[aria-pressed="true"] {
+  background: var(--green);
+  color: white;
+}
+[hidden] {
+  display: none !important;
+}
+.features {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.features h3 {
+  font:
+    500 17px Geologica,
+    Arial,
+    sans-serif;
+  margin-bottom: 8px;
+}
+.features p {
+  font-size: 14px;
+}
+.spaced {
+  margin-top: 42px;
+}
+.featured {
+  background: var(--green);
+  color: white;
+}
+.price {
+  font-size: 42px;
+  margin: 10px 0;
+}
+.featured .price {
+  color: white;
+}
+.panel ul {
+  padding-left: 20px;
+}
+.panel li {
+  margin-bottom: 9px;
+}
+.small {
+  font-size: 13px;
+  margin-top: 18px;
+}
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.certificate-button {
+  border: 0;
+  background: var(--sand);
+  border-radius: 12px;
+  padding: 12px;
+}
+.certificate-button img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+dialog {
+  border: 0;
+  border-radius: 15px;
+  padding: 40px 20px 20px;
+  max-width: 90vw;
+  max-height: 90vh;
+}
+dialog::backdrop {
+  background: #000b;
+}
+dialog img {
+  max-height: 75vh;
+  object-fit: contain;
+}
+.certificate-close {
+  position: absolute;
+  right: 10px;
+  top: 0;
+  background: none;
+  border: 0;
+  font-size: 30px;
+}
+.skip {
+  position: absolute;
+  left: -9999px;
+}
+.skip:focus {
+  left: 10px;
+  top: 10px;
+  background: white;
+  padding: 10px;
+  z-index: 10;
+}
+@media (max-width: 850px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  nav {
+    gap: 12px;
+  }
+  .hero,
+  .split {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding-block: 35px;
+  }
+  .organic {
+    max-height: 420px;
+    object-position: center 35%;
+  }
+  .cards,
+  .trio,
+  .features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .cards,
+  .trio,
+  .features {
+    grid-template-columns: 1fr;
+  }
+  .certificate-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .section {
+    padding-block: 30px;
+  }
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .organic {
+    height: 340px;
+  }
+  nav {
+    font-size: 12px;
+  }
+  .btn,
+  .outline {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
+
+/* =========================================
+   VISUAALINEN VIIMEISTELY JA HOVER-EFEKTIT
+   ========================================= */
+
+/* Taustan hienovarainen sävyvaihtelu */
+
+body {
+  background: linear-gradient(
+    135deg,
+    #faf7f2 0%,
+    #f5f0e8 50%,
+    #eae2d6 100%
+  );
+}
+
+/* Projekti- ja sisältökortit */
+
+.card,
+.panel {
+  position: relative;
+  border: 1px solid rgba(36, 63, 53, 0.12);
+  box-shadow: 0 5px 18px rgba(36, 63, 53, 0.07);
+  transition: transform 0.35s ease,
+              box-shadow 0.35s ease,
+              border-color 0.35s ease;
+}
+
+.card,
+.panel:not(.featured) {
+  background: linear-gradient(
+    145deg,
+    #faf7f2,
+    #e9dfd2
+  );
+}
+
+/* Projektikuvien animaatio */
+
+.card img {
+  transition: transform 0.5s ease;
+}
+
+/* Painikkeiden viimeistely */
+
+.btn,
+.outline,
+.filters button {
+  transition: background-color 0.3s ease,
+              color 0.3s ease,
+              transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+/* Navigaation animoitu alleviivaus */
+
+nav a:not(.btn) {
+  position: relative;
+  padding-bottom: 5px;
+  text-decoration: none;
+}
+
+nav a:not(.btn)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #243f35;
+  transition: width 0.3s ease;
+}
+
+nav a[aria-current="page"]:not(.btn) {
+  border-bottom: none;
+}
+
+nav a[aria-current="page"]:not(.btn)::after {
+  width: 100%;
+}
+
+/* Todistuskortit */
+
+.certificate-button {
+  border: 1px solid rgba(36, 63, 53, 0.12);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+/* Tummanvihreät osiot */
+
+.band {
+  background: linear-gradient(
+    125deg,
+    #192f26,
+    #243f35,
+    #395448
+  );
+}
+
+/* Etusivun henkilökuva */
+
+.organic {
+  box-shadow: 12px 15px 0 rgba(163, 170, 150, 0.25);
+  transition: transform 0.4s ease;
+}
+
+/* Hover-efektit hiirellä käytettäessä */
+
+@media (hover: hover) {
+
+  .card:hover,
+  .panel:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(36, 63, 53, 0.15);
+    border-color: #a3aa96;
+  }
+
+  .card:hover img {
+    transform: scale(1.04);
+  }
+
+  .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(36, 63, 53, 0.22);
+  }
+
+  .outline:hover {
+    background-color: #243f35;
+    color: #faf7f2;
+    transform: translateY(-3px);
+  }
+
+  nav a:not(.btn):hover::after {
+    width: 100%;
+  }
+
+  .certificate-button:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(36, 63, 53, 0.15);
+  }
+
+  .filters button:hover {
+    background-color: #243f35;
+    color: #faf7f2;
+  }
+
+  .organic:hover {
+    transform: translateY(-4px);
+  }
+}
+
+/* Näppäimistöllä käytettäessä */
+
+.card:focus-within,
+.panel:focus-within {
+  box-shadow: 0 8px 25px rgba(36, 63, 53, 0.15);
+}
+
+/* Saavutettavuus: vähennetty liike */
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .panel,
+  .card img,
+  .btn,
+  .outline,
+  .organic,
+  .certificate-button,
+  .filters button,
+  nav a::after {
+    transition: none;
+    transform: none !important;
+  }
+}

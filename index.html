@@ -1,34 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mette Holmströmin portfolio – projektit, osaaminen ja yhteystiedot.">
-  <title>Portfolio | Mette Holmström</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/script.js" defer></script>
-</head>
-<body>
-  <div class="portfolio home">
-    <header><nav aria-label="Päävalikko"><a href="projektit.html">Projektini</a>
-<a href="osaaminen.html">Osaaminen</a>
-<a href="yhteystiedot.html">Yhteystiedot</a></nav></header>
-    <main>
-      <div class="intro-layout">
-        <div class="intro-copy">
-          <h1>Mette<br>Holmström</h1>
-          <div class="intro-text">
-            <p>Olen Mette, tietojenkäsittelyn ja digitaalisten palveluiden kehittämisen opiskelija Laurea-ammattikorkeakoulussa.</p>
-            <p>Minua kiinnostaa, miten digitaalisista palveluista tehdään selkeitä, toimivia ja visuaalisesti miellyttäviä. Vahvuuksiani ovat luova ajattelu, ongelmanratkaisu ja asioiden tarkastelu käyttäjän näkökulmasta.</p>
-            <p>Tässä portfoliossa esittelen kouluprojektejani sekä kokemustani digitaalisten alustojen ylläpidosta ja kehittämisestä.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Etusivu | Mette Holmström</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Siirry sisältöön</a>
+    <header class="wrap">
+      <a class="logo" href="index.html" aria-label="Etusivu">MH.</a>
+      <nav aria-label="Päävalikko">
+        <a href="index.html" aria-current="page">Etusivu</a
+        ><a href="projektit.html">Projektini</a
+        ><a href="osaaminen.html">Osaamiseni</a
+        ><a href="yhteystiedot.html">Yhteystiedot</a
+        ><a href="palvelut.html" class="btn">Verkkosivupalvelut</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="wrap hero">
+        <div>
+          <span class="eyebrow">METTE HOLMSTRÖM · PORTFOLIO</span>
+          <h1>
+            UX/UI-suunnittelua ja verkkopalveluja, jotka
+            <em>toimivat aidosti.</em>
+          </h1>
+          <p>
+            Olen tietojenkäsittelyn opiskelija Laureassa. Minua kiinnostavat
+            selkeät, toimivat ja visuaalisesti miellyttävät digitaaliset
+            palvelut.
+          </p>
+          <a class="btn" href="projektit.html">Tutustu projekteihini →</a>
+          <a class="outline" href="osaaminen.html">Lue lisää minusta</a>
+        </div>
+        <img
+          class="organic"
+          src="images/omakuva.jpg"
+          alt="METTE HOLMSTRÖM · PORTFOLIO"
+        />
+      </section>
+      <section class="wrap trio highlights">
+        <div>◇ UX/UI-suunnittelu</div>
+        <div>▱ Verkkosivujen toteutus</div>
+        <div>✳ Visuaalinen suunnittelu</div>
+      </section>
+      <section class="wrap split section">
+        <img
+          class="rounded"
+          src="images/sankofa.png"
+          alt="Sankofa ry verkkosivusto"
+        />
+        <div>
+          <span class="eyebrow">ASIAKASPROJEKTI</span>
+          <h2>Sankofa ry – verkkosivuprojekti</h2>
+          <p>
+            Kaksikielinen verkkosivusto lasten ja nuorten taidetoimintaa
+            toteuttavalle yhdistykselle.
+          </p>
+          <a class="btn" href="https://www.sankofa.fi/">Tutustu sivustoon →</a>
+        </div>
+      </section>
+      <section class="wrap section">
+        <span class="eyebrow">VALITTUJA TÖITÄ</span>
+        <h2>Poimintoja projekteistani</h2>
+        <div class="cards">
+          <article class="card project" data-category="Visuaalinen suunnittelu">
+            <img
+              src="images/kampanja.png"
+              alt="Kampanjan suunnittelu – projektikuva"
+              loading="lazy"
+            />
+            <div class="cardbody">
+              <span class="eyebrow">Visuaalinen suunnittelu</span>
+              <h2>Kampanjan suunnittelu</h2>
+              <p>
+                Hiustenhoitotuotteen lanseerauskampanja ja Figma-prototyyppi.
+              </p>
+              <a
+                class="more"
+                href="https://www.figma.com/design/FnMUXZCDezpEmvRx4Ump8k/Kampanja?node-id=107-711"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tutustu projektiin ↗</a
+              >
+            </div>
+          </article>
+          <article class="card project" data-category="UX/UI">
+            <img
+              src="images/figma.web.png"
+              alt="Ravintolan digipalvelu – projektikuva"
+              loading="lazy"
+            />
+            <div class="cardbody">
+              <span class="eyebrow">UX/UI</span>
+              <h2>Ravintolan digipalvelu</h2>
+              <p>Digipalvelun mallinnus ja prototypointi Figmalla.</p>
+              <a
+                class="more"
+                href="https://www.figma.com/proto/Uyqt47PkV9EQf3n2AGcBfE/Ravintola-varaus--Web?node-id=1-2"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tutustu projektiin ↗</a
+              >
+            </div>
+          </article>
+          <article class="card project" data-category="Verkkokehitys">
+            <img
+              src="images/referenssi1.png"
+              alt="Websivun kehittäminen – projektikuva"
+              loading="lazy"
+            />
+            <div class="cardbody">
+              <span class="eyebrow">Verkkokehitys</span>
+              <h2>Websivun kehittäminen</h2>
+              <p>Monisivuinen verkkosivusto HTML- ja CSS-tekniikoilla.</p>
+              <a
+                class="more"
+                href="https://me77e.github.io/Websivuston_kehittaminen_syksy_2025/Ws07_projekti/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tutustu projektiin ↗</a
+              >
+            </div>
+          </article>
+        </div>
+        <a class="btn" href="projektit.html">Kaikki projektit →</a>
+      </section>
+      <section class="band">
+        <div class="wrap split">
+          <h2>Tarvitsetko verkkosivut yrityksellesi?</h2>
+          <div>
+            <p>
+              Tutustu verkkosivupalveluihini ja käyttäjälähtöisen suunnittelun
+              hyötyihin.
+            </p>
+            <a class="btn" href="palvelut.html">Tutustu palveluihin →</a>
           </div>
         </div>
-        <img class="portrait" src="images/omakuva.jpg" alt="Mette Holmström" width="263" height="352">
-      </div>
+      </section>
     </main>
-    <footer class="site-footer">
-  <p>© 2026 Mette Holmström · Sivusto suunniteltu ja toteutettu itse</p>
-</footer>
-  </div>
-</body>
+    <footer>
+      <div class="wrap footer">
+        <a class="logo" href="index.html">MH.</a
+        ><span>© 2026 Mette Holmström · Suunniteltu ja toteutettu itse</span
+        ><a href="https://github.com/me77e">GitHub ↗</a
+        ><a href="https://www.linkedin.com/in/mette-holmström-3308ab381"
+          >LinkedIn ↗</a
+        >
+      </div>
+    </footer>
+  </body>
 </html>
